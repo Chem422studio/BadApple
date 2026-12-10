@@ -6,10 +6,15 @@
 </head>
 <body style="background: black; display: grid; place-items: center; height: 100vh; margin: 0;">
 
-  <video autoplay loop playsinline controls style="max-width: 90%; max-height: 90%;">
+  <video autoplay loop playsinline style="max-width: 90%; max-height: 90%;">
     <source src="./test.mp4" type="video/mp4">
-    Your browser does not support HTML video.
   </video>
+
+  <script>
+    const video = document.querySelector("video");
+    video.muted = false;
+    video.play().catch(() => {});
+  </script>
 
 </body>
 </html>
